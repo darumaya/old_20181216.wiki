@@ -81,6 +81,8 @@ $ cd darumaya
 
 - Clone As: に darumaya.github.io と入力されているのを確認して、Cloneを実行する。
 - 2018/3/25 OSがHigh Sierraになったせいか、HDDスリープが働いてDLがコケる場合がある。その場合、システム環境設定→省エネルギーからHDDスリープを解除して再Cloneする
+- 2018/12/16 ファイル容量が大きいと、Clone中にエラーで止まる。以下URL参照し、git config --global http.postBuffer 1G を実行。
+- http://chuckwebtips.hatenablog.com/entry/2017/12/29/130911
 
 ## 3. レポジトリの環境構築
 
