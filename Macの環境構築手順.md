@@ -81,8 +81,6 @@ $ cd darumaya
 
 - Clone As: に darumaya.github.io と入力されているのを確認して、Cloneを実行する。
 - 2018/3/25 OSがHigh Sierraになったせいか、HDDスリープが働いてDLがコケる場合がある。その場合、システム環境設定→省エネルギーからHDDスリープを解除して再Cloneする
-- 2018/12/16 cloneで失敗する場合、以下のサイトを読む。($ git config --global http.postBuffer 2M を実行するってこと。)
-- https://stackoverflow.com/questions/39939055/rpc-failed-curl-56-sslread-return-error-9806-mib-s/39940585#39940585
 
 ## 3. レポジトリの環境構築
 
